@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Mahdiyar%20Delavari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20CE%20Student&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:161b22,65:1f6feb,100:8957e5&height=260&section=header&text=Mahdiyar%20Delavari&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Builder&descAlignY=56&descSize=19&descColor=c9d1d9" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+AI-powered+products;Go+%C2%B7+TypeScript+%C2%B7+Python;Self-hosted+tools+%26+automation;Turning+ideas+into+shipped+software" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=I+build+AI-powered+products+%F0%9F%A4%96;Go+%C2%B7+TypeScript+%C2%B7+Python;Self-hosted+tools+%26+automation+systems;From+idea+%E2%86%92+shipped+software+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 <br/>
 
-<a href="https://mahdiyar.codes"><img src="https://img.shields.io/badge/Portfolio-mahdiyar.codes-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/MahdiyarDelavari?tab=followers"><img src="https://img.shields.io/github/followers/MahdiyarDelavari?style=for-the-badge&color=8957e5&label=Followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=MahdiyarDelavari&style=for-the-badge&color=1f6feb" />
+<a href="https://github.com/MahdiyarDelavari?tab=followers"><img src="https://img.shields.io/github/followers/MahdiyarDelavari?style=for-the-badge&color=8957e5&labelColor=161b22&label=Followers" /></a>
+<a href="https://github.com/MahdiyarDelavari?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24-1f6feb?style=for-the-badge&labelColor=161b22&logo=github&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=MahdiyarDelavari&style=for-the-badge&color=1f6feb&labelColor=161b22&label=Profile+Views" />
 
 </div>
 
@@ -16,103 +16,138 @@
 
 ## 👋 About me
 
-I'm a Computer Engineering student and AI engineer from Tehran, building products at the intersection of **AI, automation and the web**. I like shipping complete things — from a self-hosted ChatGPT clone running on Ollama, to Go tools that manage remote servers over SSH, to SEO systems that move real businesses up Google's rankings.
+I'm a **Computer Engineering student & AI engineer** from Tehran, building at the intersection of **AI, automation and the web**. I like shipping complete things — a self-hosted ChatGPT clone on Ollama, Go tools that manage remote servers over SSH, and systems that move real businesses up Google's rankings.
 
-- 🔭 Currently building AI agents, automation systems and sellable SaaS-style tools
-- 🌱 Deep into LLM tooling, self-hosting and developer experience
-- ⚡ Fun fact: half my projects start as "this should exist" — then I build it
+<table>
+<tr>
+<td>🔭</td><td><b>Now:</b> AI agents, automation systems & sellable SaaS-style tools</td>
+<td>🌱</td><td><b>Learning:</b> LLM tooling, self-hosting, developer experience</td>
+</tr>
+<tr>
+<td>⚡</td><td><b>Style:</b> "this should exist" → builds it</td>
+<td>🎯</td><td><b>Goal:</b> products people actually pay for</td>
+</tr>
+</table>
 
 ## 🛠️ Tech stack
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<img src="https://skillicons.dev/icons?i=ts,js,go,py&theme=dark" height="48" />
+<br/><sub><b>Languages</b></sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs&theme=dark" height="48" />
+<br/><sub><b>Frontend & Backend</b></sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=sqlite,postgres,redis,docker,linux,git,github,vscode&theme=dark" height="48" />
+<br/><sub><b>Data, DevOps & Tools</b></sub>
 
 </div>
+
+<br/>
+
+<table align="center">
+<tr>
+<th align="left">🤖 AI / LLM</th>
+<th align="left">🌐 Web</th>
+<th align="left">⚙️ Systems</th>
+</tr>
+<tr>
+<td>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/LLM_Agents-8957e5?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG_%26_Search-1f6feb?style=flat-square" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-238636?style=flat-square" />
+</td>
+<td>
+<img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/React_%2B_Vite-61DAFB?style=flat-square&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white" />
+<img src="https://img.shields.io/badge/SEO-FF7139?style=flat-square" />
+</td>
+<td>
+<img src="https://img.shields.io/badge/SSH_%2F_SFTP-161b22?style=flat-square&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/Self--Hosting-1f6feb?style=flat-square" />
+<img src="https://img.shields.io/badge/Automation-8957e5?style=flat-square" />
+<img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+</td>
+</tr>
+</table>
 
 ## 🚀 Featured projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📦 [all-in-one-scp](https://github.com/MahdiyarDelavari/all-in-one-scp) ⭐ 3
 Cross-platform Go app for SSH & SFTP downloads with a browser UI.
 
-`Go` · `SSH` · `SFTP`
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![SSH](https://img.shields.io/badge/-SSH-161b22?style=flat-square) ![SFTP](https://img.shields.io/badge/-SFTP-8957e5?style=flat-square)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🤖 [ollama-ai-host](https://github.com/MahdiyarDelavari/ollama-ai-host)
 A pixel-perfect ChatGPT clone powered by Ollama — streaming, persistent SQLite storage, Next.js 15.
 
-`TypeScript` · `Next.js` · `Ollama`
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 💬 [realtime-chat](https://github.com/MahdiyarDelavari/realtime-chat)
 Anonymous two-person realtime chat with private rooms and self-destructing history.
 
-`TypeScript` · `WebSockets`
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![WebSockets](https://img.shields.io/badge/-WebSockets-238636?style=flat-square)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🖥️ [screen-management](https://github.com/MahdiyarDelavari/screen-management)
 Polished Go web app for managing GNU screen sessions across remote servers over SSH.
 
-`Go` · `SSH` · `DevTools`
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![DevTools](https://img.shields.io/badge/-DevTools-1f6feb?style=flat-square)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🧠 [knowledge-notes-agent](https://github.com/MahdiyarDelavari/knowledge-notes-agent)
-Python assistant that saves and searches your notes, with per-chat persistent history and summarization.
+Python assistant that saves & searches your notes — per-chat persistent history, summarization.
 
-`Python` · `AI Agent`
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![AI Agent](https://img.shields.io/badge/-AI_Agent-8957e5?style=flat-square)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📋 [jira_clone_app](https://github.com/MahdiyarDelavari/jira_clone_app)
 A Jira-inspired project management app built with Next.js and Appwrite.
 
-`TypeScript` · `Next.js` · `Appwrite`
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Appwrite](https://img.shields.io/badge/-Appwrite-F02E65?style=flat-square&logo=appwrite&logoColor=white)
 
 </td>
 </tr>
 </table>
 
-## 📊 GitHub stats
+## 📊 Commits & stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MahdiyarDelavari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=8957e5&text_color=c9d1d9" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahdiyarDelavari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=MahdiyarDelavari&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=8957e5&text_color=c9d1d9&rank_icon=github" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahdiyarDelavari&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MahdiyarDelavari&theme=tokyonight&hide_border=true&background=0d1117&ring=8957e5&fire=58a6ff&currStreakLabel=58a6ff" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MahdiyarDelavari&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MahdiyarDelavari&theme=tokyonight&utcOffset=3.5" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MahdiyarDelavari&theme=tokyonight" height="180" />
 
 </div>
 
@@ -120,6 +155,8 @@ A Jira-inspired project management app built with Next.js and Appwrite.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" />
+<sub>⭐ Star a repo if it helped you — it genuinely makes my day.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=130&section=footer" width="100%" />
 
 </div>
