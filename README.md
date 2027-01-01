@@ -13,6 +13,13 @@
 </div>
 
 <div align="center">
+
+[About me](#-about-me) · [Tech stack](#️-tech-stack) · [Featured projects](#-featured-projects) · [Commits & stats](#-commits--stats) · [Contribution activity](#-contribution-activity)
+
+</div>
+
+
+<div align="center">
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1f6feb,50:8957e5,100:0d1117&height=55&section=header&text=&animation=twinkling" width="100%" alt="" />
 </div>
 
