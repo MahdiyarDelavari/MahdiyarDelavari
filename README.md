@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:161b22,65:1f6feb,100:8957e5&height=260&section=header&text=Mahdiyar%20Delavari&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Builder&descAlignY=56&descSize=19&descColor=c9d1d9" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:161b22,65:1f6feb,100:8957e5&height=260&section=header&text=Mahdiyar%20Delavari&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Builder&descAlignY=56&descSize=19&descColor=c9d1d9" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=I+build+AI-powered+products+%F0%9F%A4%96;Go+%C2%B7+TypeScript+%C2%B7+Python;Self-hosted+tools+%26+automation+systems;From+idea+%E2%86%92+shipped+software+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=720&lines=I+build+AI-powered+products+%F0%9F%A4%96;Go+%C2%B7+TypeScript+%C2%B7+Python;AI+agents+%26+automation+systems+%E2%9A%A1;Self-hosted+tools+that+actually+ship+%F0%9F%9B%A0%EF%B8%8F;From+idea+%E2%86%92+shipped+software+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -12,7 +12,9 @@
 
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1f6feb,50:8957e5,100:0d1117&height=55&section=header&text=&animation=twinkling" width="100%" />
+</div>
 
 ## 👋 About me
 
@@ -28,6 +30,10 @@ I'm a **Computer Engineering student & AI engineer** from Tehran, building at th
 <td>🎯</td><td><b>Goal:</b> products people actually pay for</td>
 </tr>
 </table>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1f6feb,50:8957e5,100:0d1117&height=55&section=header&text=&animation=twinkling" width="100%" />
+</div>
 
 ## 🛠️ Tech stack
 
@@ -77,6 +83,10 @@ I'm a **Computer Engineering student & AI engineer** from Tehran, building at th
 </td>
 </tr>
 </table>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1f6feb,50:8957e5,100:0d1117&height=55&section=header&text=&animation=twinkling" width="100%" />
+</div>
 
 ## 🚀 Featured projects
 
@@ -137,6 +147,10 @@ A Jira-inspired project management app built with Next.js and Appwrite.
 </tr>
 </table>
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1f6feb,50:8957e5,100:0d1117&height=55&section=header&text=&animation=twinkling" width="100%" />
+</div>
+
 ## 📊 Commits & stats
 
 <div align="center">
@@ -151,7 +165,29 @@ A Jira-inspired project management app built with Next.js and Appwrite.
 
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1f6feb,50:8957e5,100:0d1117&height=55&section=header&text=&animation=twinkling" width="100%" />
+</div>
+
+## 📈 Contribution activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MahdiyarDelavari&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&area_color=1f6feb&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
+
+</div>
+
+## 🐍 Watch the snake eat my contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MahdiyarDelavari/MahdiyarDelavari/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MahdiyarDelavari/MahdiyarDelavari/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MahdiyarDelavari/MahdiyarDelavari/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
 
 <div align="center">
 
